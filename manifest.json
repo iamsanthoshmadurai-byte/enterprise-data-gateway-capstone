@@ -1,0 +1,18 @@
+{
+"name": "Enterprise Data Gateway Capstone",
+"description": "Read-only SQL generator and MCP data gateway grounded in the VeloScale schema dictionary.",
+"version": "1.0.0",
+"developer": "Deepesh Kumar Jain",
+"category": "Developer Tools",
+"visibility": "private",
+"skills": [
+{
+"name": "dev-gateway",
+"file": "skills/dev-gateway/SKILL.md",
+"description": "Use when querying VeloScale orders, tenants, or failed_jobs schemas or invoking the ReadOnly DB MCP server."
+}
+],
+"references": [
+"references/Database_Schema_Dictionary.md"
+]
+}
